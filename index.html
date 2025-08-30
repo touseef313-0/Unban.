@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp Unban Tool</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #4a90e2, #9013fe);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        color: #fff;
+    }
+    .container {
+        background: rgba(0,0,0,0.5);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        text-align: center;
+        width: 300px;
+    }
+    h1 {
+        margin-bottom: 20px;
+    }
+    input[type=text], input[type=email] {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: none;
+        border-radius: 8px;
+    }
+    button {
+        padding: 10px 20px;
+        background-color: #ff4757;
+        border: none;
+        border-radius: 8px;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    button:hover {
+        background-color: #ff6b81;
+    }
+    .message {
+        margin-top: 15px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>WhatsApp Unban Tool</h1>
+    <input type="text" id="number" placeholder="Enter Your Number">
+    <input type="email" id="email" placeholder="Enter Your Email">
+    <button onclick="submitForm()">Unban Account</button>
+    <div class="message" id="message"></div>
+</div>
+<script>
+    function submitForm() {
+        const number = document.getElementById('number').value;
+        const email = document.getElementById('email').value;if(number && email) {
+        document.getElementById('message').innerText = 'Your request has been submitted!';
+    } else {
+        document.getElementById('message').innerText = 'Please fill all fields.';
+    }
+}
+
+</script>
+</body>
+</html>
